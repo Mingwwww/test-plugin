@@ -1,0 +1,9 @@
+{
+  "id": "test-plugin",
+  "name": "Test Plugin",
+  "description": "A minimal test plugin",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@openbmb/test-plugin",
+  "version": "0.0.1",
+  "description": "Test plugin for scan verification",
+  "type": "module",
+  "main": "./index.ts",
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "compat": {
+      "pluginApi": ">=2026.3.22"
+    }
+  }
+}
